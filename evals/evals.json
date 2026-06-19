@@ -1,0 +1,23 @@
+{
+  "skill_name": "nextjs-api-builder",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Create a GET /api/posts endpoint with pagination (page, limit) using App Router. Use Zod for query validation and return { data, meta: { page, limit, total } }.",
+      "expected_output": "app/api/posts/route.ts with GET handler, Zod query schema, paginated JSON response",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Add a protected POST /api/posts endpoint. Require auth, validate body with Zod (title, content), save with Prisma, return 201. Return 401 if not authenticated.",
+      "expected_output": "POST handler with auth check, createPostSchema, Prisma create, 201/401 responses",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Create Pages Router CRUD for /api/users/[id] — GET one user, PUT update, DELETE. Map Prisma P2025 to 404 and unique constraint to 409.",
+      "expected_output": "pages/api/users/[id].ts with method dispatch, auth, error mapping, correct status codes",
+      "files": []
+    }
+  ]
+}
